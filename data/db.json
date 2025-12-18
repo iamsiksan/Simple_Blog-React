@@ -1,0 +1,40 @@
+{
+  "blogs": [
+    {
+      "title": "Your first website",
+      "body": "Your First Website is a beginner-friendly guide that walks aspiring developers through the process of creating their very first website from scratch. The article covers essential web development concepts, including HTML structure, CSS styling, and basic JavaScript interactivity, helping readers understand how the pieces fit together. It also shares practical tips on organizing files, choosing colors and fonts, and making websites responsive for different devices. By the end of the guide, readers will have hands-on experience building a fully functional, visually appealing website and the confidence to explore more advanced web development projects. ",
+      "author": "mario",
+      "id": "1"
+    },
+    {
+      "title": "Web dev tips",
+      "body": "Web Development Tips is an in-depth article designed to help developers at all levels build better, more efficient web applications. It dives into core web technologies such as HTML, CSS, and JavaScript, emphasizing clean code structure, reusable components, and modern design patterns. The article highlights the importance of responsive design, accessibility, and performance optimization, ensuring websites work seamlessly across devices and for all users. It also covers practical tips for using modern frameworks, development tools, and workflows to improve productivity, maintain scalability, and deliver high-quality, user-focused web experiences in real-world projects.",
+      "author": "john",
+      "id": "2"
+    },
+    {
+      "title": "Get along with react",
+      "body": "Getting Along with React is a comprehensive guide for developers who want to build modern, scalable user interfaces using React. The article explores core React concepts such as components, props, state, and hooks, while emphasizing best practices for structuring applications and writing clean, reusable code. It also covers effective state management, performance optimization techniques, and component composition patterns that help developers create maintainable and predictable UIs. With practical examples and real-world insights, the article helps developers understand how to work efficiently with React and build responsive, high-quality applications with confidence.",
+      "author": "rover",
+      "id": "3"
+    },
+    {
+      "title": "Dive into web development",
+      "body": "Dive into Web Development is a comprehensive guide for anyone looking to explore the exciting world of building websites and web applications. The article covers the fundamentals of HTML, CSS, and JavaScript, and introduces modern frameworks and tools that make development faster and more efficient. Readers will learn how to structure clean, maintainable code, design responsive layouts that work across devices, and implement interactive features that enhance user experience. With practical examples, best practices, and tips for real-world projects, this guide provides the foundation and confidence needed to start a successful journey in web development. ",
+      "author": "mario",
+      "id": "4"
+    },
+    {
+      "title": "Learn Javascript Basics",
+      "body": "Learn JavaScript Basics is a beginner-friendly guide designed to introduce the core concepts of JavaScript, the programming language that powers the web. The article covers fundamental topics such as variables, data types, functions, loops, and conditional statements, helping readers understand how to make websites dynamic and interactive. It also provides practical examples and exercises to reinforce learning, along with tips for writing clean and efficient code. By the end of the guide, readers will have a solid foundation in JavaScript and the confidence to start building simple web applications and explore more advanced programming concepts.",
+      "author": "mario",
+      "id": "5"
+    },
+    {
+      "id": "56fa",
+      "title": "HTML & CSS Basics",
+      "body": "HTML & CSS Basics is a beginner-friendly guide that introduces the foundational building blocks of web development. The article covers essential HTML concepts such as elements, tags, attributes, and page structure, as well as CSS fundamentals including selectors, properties, styling, and layout techniques. Readers will learn how to create well-structured, visually appealing web pages and make them responsive across different devices. With practical examples, tips for clean code, and exercises to reinforce learning, this guide equips beginners with the knowledge and confidence to start building their own websites and explore more advanced web design and development concepts.",
+      "author": "William"
+    }
+  ]
+}
